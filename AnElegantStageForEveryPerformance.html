@@ -1,0 +1,533 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Oceana Theater | Brighton Beach, Brooklyn NY 11235 | 646-200-1555</title>
+<meta name="description" content="Oceana Theater — a premier performing arts theater and event venue in Brighton Beach, Brooklyn. Concerts, private theater rentals, event hall & community events. Call 646-200-1555."/>
+<link rel="canonical" href="https://oceanatheater.com"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;0,900;1,500;1,600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"PerformingArtsTheater","name":"Oceana Theater","url":"https://oceanatheater.com","telephone":"646-200-1555","address":{"@type":"PostalAddress","streetAddress":"1029 Brighton Beach Ave","addressLocality":"Brooklyn","addressRegion":"NY","postalCode":"11235","addressCountry":"US"},"paymentAccepted":"Cash, Credit Card","areaServed":"Brooklyn, NY","sameAs":["https://www.google.com/maps?cid=2251486623248392015"]}]}
+</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'Poppins',sans-serif;font-size:16px;color:#1a2744;background:#f8f5ec;}
+a{text-decoration:none;color:inherit;}
+:root{
+  --navy:#1a2744;
+  --navy2:#24365c;
+  --navy3:#3b5padding;
+  --burgundy:#7a1f3d;
+  --burgundy2:#9c2c4f;
+  --burgundy3:#b8547a;
+  --gold:#c9a227;
+  --gold2:#dbb94a;
+  --gold3:#ecd48f;
+  --cream:#f8f5ec;
+  --ivory:#f2ece0;
+  --linen:#ebe2cd;
+  --beige:#e2d6b8;
+  --warm-white:#fdfbf5;
+  --espresso:#1a2744;
+  --muted:#6b6456;
+  --border:#d7c9a4;
+  --white:#ffffff;
+  --shadow:0 6px 40px rgba(26,39,68,0.14);
+  --radius:4px;--radius2:12px;
+}
+header{position:sticky;top:0;z-index:1000;background:var(--warm-white);border-bottom:1px solid var(--border);box-shadow:0 2px 16px rgba(26,39,68,0.08);}
+.header-inner{max-width:1320px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:0 40px;height:76px;gap:16px;}
+.logo-wrap{display:flex;align-items:center;gap:14px;}
+.logo-wrap img{height:46px;width:auto;object-fit:contain;}
+.logo-text{font-family:'Playfair Display',serif;color:var(--espresso);}
+.logo-text strong{display:block;font-size:19px;font-weight:800;letter-spacing:.2px;}
+.logo-text small{display:block;font-size:10px;font-weight:600;color:var(--gold);letter-spacing:3px;text-transform:uppercase;margin-top:2px;font-family:'Poppins',sans-serif;}
+nav{display:flex;align-items:center;gap:4px;}
+nav a{color:var(--muted);font-size:13.5px;font-weight:500;padding:8px 16px;border-radius:var(--radius);transition:color .2s,background .2s;}
+nav a:hover,nav a.active{color:var(--espresso);background:var(--ivory);}
+.hdr-right{display:flex;align-items:center;gap:14px;}
+.hdr-phone{color:var(--burgundy2);font-size:13.5px;font-weight:700;display:flex;align-items:center;gap:7px;padding:8px 18px;border:1.5px solid var(--border);border-radius:30px;transition:border-color .2s,background .2s;}
+.hdr-phone:hover{border-color:var(--burgundy);background:var(--ivory);}
+.btn-book{background:linear-gradient(135deg,var(--burgundy),var(--burgundy2));color:#fff;font-size:13.5px;font-weight:700;padding:10px 24px;border-radius:30px;border:none;cursor:pointer;transition:transform .2s,box-shadow .2s;box-shadow:0 3px 16px rgba(122,31,61,0.35);}
+.btn-book:hover{transform:translateY(-1px);box-shadow:0 6px 24px rgba(122,31,61,0.55);}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:6px;}
+.hamburger span{width:24px;height:2px;background:var(--burgundy);display:block;border-radius:2px;transition:all .3s;}
+.hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.hamburger.open span:nth-child(2){opacity:0;}
+.hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+.mobile-nav{display:none;background:var(--warm-white);flex-direction:column;padding:12px 28px 24px;border-top:1px solid var(--border);}
+.mobile-nav a{color:var(--muted);font-size:16px;font-weight:500;padding:12px 0;border-bottom:1px solid var(--border);display:block;}
+.mobile-nav.open{display:flex;}
+.page{display:none;}.page.active{display:block;}
+.ticker{background:var(--navy);padding:10px 0;overflow:hidden;}
+.ticker-inner{display:flex;animation:ticker 32s linear infinite;white-space:nowrap;}
+.ticker span{padding:0 48px;color:var(--gold3);font-size:12px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;}
+.ticker span::after{content:'✦';margin-left:48px;opacity:.5;color:var(--gold);}
+@keyframes ticker{0%{transform:translateX(0);}100%{transform:translateX(-50%);}}
+.hero{background:var(--ivory);min-height:90vh;display:grid;grid-template-columns:1fr 1fr;position:relative;overflow:hidden;}
+.hero-left{padding:100px 64px 80px;display:flex;flex-direction:column;justify-content:center;position:relative;z-index:2;}
+.hero-label{display:inline-flex;align-items:center;gap:10px;margin-bottom:32px;}
+.hero-label-line{width:36px;height:1px;background:var(--gold);}
+.hero-label-text{color:var(--gold);font-size:11px;font-weight:600;letter-spacing:3.5px;text-transform:uppercase;}
+.hero h1{font-family:'Playfair Display',serif;color:var(--espresso);font-size:clamp(3rem,5.5vw,5.2rem);font-weight:600;line-height:1.06;margin-bottom:28px;}
+.hero h1 em{font-style:italic;color:var(--burgundy2);font-weight:700;}
+.hero h1 strong{font-weight:800;display:block;}
+.hero-desc{color:var(--muted);font-size:16px;line-height:1.88;max-width:420px;margin-bottom:48px;font-weight:400;}
+.hero-actions{display:flex;gap:16px;flex-wrap:wrap;align-items:center;}
+.btn-primary{background:linear-gradient(135deg,var(--burgundy),var(--burgundy2));color:#fff;font-size:15px;font-weight:600;padding:15px 38px;border-radius:30px;border:none;cursor:pointer;transition:transform .25s,box-shadow .25s;display:inline-block;box-shadow:0 4px 24px rgba(122,31,61,0.38);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 36px rgba(122,31,61,0.55);}
+.btn-ghost{background:transparent;color:var(--espresso);font-size:15px;font-weight:500;padding:14px 32px;border-radius:30px;border:1.5px solid var(--border);cursor:pointer;transition:border-color .2s,background .2s;display:inline-block;}
+.btn-ghost:hover{border-color:var(--burgundy2);background:var(--ivory);}
+.hero-stats{display:flex;gap:40px;margin-top:64px;padding-top:48px;border-top:1px solid var(--border);flex-wrap:wrap;}
+.hstat-num{font-family:'Playfair Display',serif;font-size:2.6rem;font-weight:700;color:var(--burgundy2);line-height:1;}
+.hstat-lbl{color:var(--muted);font-size:11px;letter-spacing:1.5px;text-transform:uppercase;margin-top:6px;font-weight:500;}
+.hero-right{position:relative;overflow:hidden;}
+.hero-right::before{content:'';position:absolute;inset:0;background:linear-gradient(to right,var(--ivory) 0%,transparent 25%);z-index:1;}
+.hero-img{width:100%;height:100%;object-fit:cover;}
+.hero-badge-float{position:absolute;bottom:48px;right:40px;z-index:3;background:rgba(26,39,68,0.92);backdrop-filter:blur(8px);color:#fff;padding:20px 28px;border-radius:var(--radius2);text-align:center;}
+.hero-badge-float strong{display:block;font-family:'Playfair Display',serif;font-size:2rem;font-weight:700;color:var(--gold2);}
+.hero-badge-float span{font-size:11px;letter-spacing:2px;text-transform:uppercase;opacity:.9;}
+.service-marquee{background:var(--linen);padding:18px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border);overflow:hidden;}
+.marquee-inner{display:flex;animation:ticker 38s linear infinite;white-space:nowrap;}
+.marquee-item{padding:0 36px;color:var(--espresso);font-size:13px;letter-spacing:2px;text-transform:uppercase;font-weight:600;}
+.marquee-item::after{content:'◆';margin-left:36px;color:var(--burgundy2);font-size:8px;vertical-align:middle;}
+section{padding:96px 24px;}
+.container{max-width:1240px;margin:0 auto;}
+.sec-eyebrow{display:flex;align-items:center;gap:14px;margin-bottom:16px;}
+.eyebrow-line{width:32px;height:1px;background:var(--gold);}
+.eyebrow-text{color:var(--gold);font-size:10.5px;font-weight:600;letter-spacing:3.5px;text-transform:uppercase;}
+.sec-title{font-family:'Playfair Display',serif;font-size:clamp(2.2rem,4vw,3.6rem);font-weight:600;color:var(--espresso);line-height:1.14;margin-bottom:20px;}
+.sec-title em{font-style:italic;color:var(--burgundy2);font-weight:700;}
+.sec-sub{color:var(--muted);font-size:16px;line-height:1.86;max-width:560px;font-weight:400;margin-bottom:52px;}
+.centered{text-align:center;}
+.centered .sec-eyebrow{justify-content:center;}
+.bg-ivory{background:var(--ivory);}
+.bg-linen{background:var(--linen);}
+.bg-cream{background:var(--warm-white);}
+.bg-beige{background:var(--beige);}
+.features-split{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;}
+.features-img-col{position:relative;}
+.features-img-col img{width:100%;border-radius:var(--radius2);display:block;box-shadow:0 20px 60px rgba(26,39,68,0.18);}
+.feat-accent{position:absolute;top:-24px;left:-24px;width:180px;height:180px;border:2px solid var(--burgundy3);border-radius:var(--radius2);opacity:.28;pointer-events:none;}
+.feat-badge{position:absolute;bottom:-28px;right:-28px;background:var(--gold);color:var(--espresso);border-radius:var(--radius2);padding:24px 30px;text-align:center;box-shadow:0 8px 32px rgba(201,162,39,0.45);}
+.feat-badge strong{display:block;font-family:'Playfair Display',serif;font-size:2.4rem;font-weight:700;line-height:1;}
+.feat-badge small{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;opacity:.92;font-weight:600;}
+.features-list{display:flex;flex-direction:column;gap:22px;margin:32px 0;}
+.feat-item{display:flex;gap:18px;align-items:flex-start;}
+.feat-icon{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,var(--burgundy),var(--burgundy2));flex-shrink:0;display:flex;align-items:center;justify-content:center;}
+.feat-body h4{font-family:'Playfair Display',serif;font-size:20px;font-weight:700;color:var(--espresso);margin-bottom:5px;}
+.feat-body p{color:var(--muted);font-size:14px;line-height:1.70;font-weight:400;}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:var(--border);}
+.svc-tile{background:var(--warm-white);padding:0;position:relative;transition:background .25s;overflow:hidden;}
+.svc-tile-img{width:100%;height:180px;object-fit:cover;display:block;}
+.svc-tile-body{padding:32px;}
+.svc-tile:hover{background:var(--ivory);}
+.svc-num{font-family:'Playfair Display',serif;font-size:3.5rem;font-weight:700;color:var(--linen);position:absolute;top:188px;right:20px;line-height:1;pointer-events:none;}
+.svc-tile h3{font-family:'Playfair Display',serif;font-size:22px;font-weight:700;color:var(--espresso);margin:28px 0 12px;}
+.svc-tile p{color:var(--muted);font-size:14px;line-height:1.72;font-weight:400;margin-bottom:22px;}
+.svc-link{color:var(--burgundy2);font-size:13px;font-weight:600;letter-spacing:.5px;display:flex;align-items:center;gap:6px;cursor:pointer;}
+.svc-link::after{content:'→';transition:transform .2s;}
+.svc-tile:hover .svc-link::after{transform:translateX(4px);}
+.about-editorial{display:grid;grid-template-columns:5fr 7fr;gap:0;min-height:600px;}
+.about-img-side{position:relative;overflow:hidden;}
+.about-img-side img{width:100%;height:100%;object-fit:cover;display:block;}
+.about-img-side::after{content:'';position:absolute;inset:0;background:linear-gradient(to right,transparent 60%,var(--ivory) 100%);}
+.about-text-side{background:var(--ivory);padding:80px 60px;display:flex;flex-direction:column;justify-content:center;}
+.about-text-side p{color:var(--muted);font-size:16px;line-height:1.88;margin-bottom:18px;font-weight:400;}
+.about-checks{list-style:none;margin:28px 0 36px;}
+.about-checks li{display:flex;align-items:center;gap:12px;color:var(--espresso);font-size:15px;padding:10px 0;border-bottom:1px solid var(--border);font-weight:500;}
+.about-checks li:last-child{border-bottom:none;}
+.check-dot{width:8px;height:8px;border-radius:50%;background:var(--gold);flex-shrink:0;}
+.testi-layout{display:grid;grid-template-columns:1fr 2fr;gap:56px;align-items:start;}
+.testi-left{position:sticky;top:100px;}
+.testi-left .big-quote{font-family:'Playfair Display',serif;font-size:9rem;color:var(--burgundy3);opacity:.18;line-height:.7;margin-bottom:-20px;}
+.testi-right{display:flex;flex-direction:column;gap:24px;}
+.testi-card{background:var(--white);border-radius:var(--radius2);padding:34px;box-shadow:var(--shadow);border:1px solid var(--border);position:relative;}
+.stars{color:var(--gold);font-size:14px;letter-spacing:3px;margin-bottom:16px;}
+.testi-card p{color:var(--espresso);font-size:16px;line-height:1.78;font-family:'Playfair Display',serif;font-style:italic;margin-bottom:22px;font-weight:500;}
+.testi-author{display:flex;align-items:center;gap:14px;}
+.testi-avatar{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--burgundy),var(--burgundy2));display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:16px;}
+.testi-name{font-weight:600;font-size:14px;color:var(--espresso);}
+.testi-loc{font-size:12px;color:var(--muted);}
+.testi-tag{position:absolute;top:28px;right:28px;background:var(--ivory);color:var(--burgundy2);font-size:10px;font-weight:600;letter-spacing:2px;text-transform:uppercase;padding:5px 12px;border-radius:20px;}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;}
+.why-card{border:1px solid var(--border);border-radius:var(--radius2);padding:34px 26px;background:var(--white);transition:transform .2s,box-shadow .2s,border-color .2s;}
+.why-card:hover{transform:translateY(-6px);box-shadow:0 16px 52px rgba(26,39,68,0.10);border-color:var(--burgundy3);}
+.why-icon{width:52px;height:52px;border-radius:14px;background:var(--ivory);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;margin-bottom:20px;font-size:22px;}
+.why-card h3{font-family:'Playfair Display',serif;font-size:20px;font-weight:700;color:var(--espresso);margin-bottom:10px;}
+.why-card p{color:var(--muted);font-size:14px;line-height:1.70;font-weight:400;}
+.faq-cols{display:grid;grid-template-columns:1fr 2fr;gap:72px;align-items:start;}
+.faq-sidebar{position:sticky;top:100px;}
+.faq-sidebar .big-text{font-family:'Playfair Display',serif;font-size:5rem;font-weight:700;color:var(--espresso);line-height:1.1;margin-bottom:16px;}
+.faq-sidebar p{color:var(--muted);font-size:15px;line-height:1.80;font-weight:400;margin-bottom:28px;}
+.faq-list{display:flex;flex-direction:column;gap:0;}
+.faq-item{border-bottom:1px solid var(--border);}
+.faq-q{padding:22px 0;font-weight:600;font-size:16px;color:var(--espresso);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;user-select:none;}
+.faq-q svg{flex-shrink:0;transition:transform .3s;color:var(--gold);}
+.faq-q.open svg{transform:rotate(180deg);}
+.faq-q.open{color:var(--burgundy2);}
+.faq-a{display:none;padding:0 0 22px;color:var(--muted);font-size:15px;line-height:1.78;font-weight:400;}
+.faq-a.open{display:block;}
+.contact-section{background:var(--ivory);}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start;}
+.contact-form-wrap{background:var(--white);border:1px solid var(--border);border-radius:var(--radius2);padding:44px;box-shadow:var(--shadow);}
+.contact-form-wrap h3{font-family:'Playfair Display',serif;color:var(--espresso);font-size:2rem;font-weight:700;margin-bottom:8px;}
+.contact-form-wrap > p{color:var(--muted);font-size:14px;margin-bottom:32px;font-weight:400;}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+.form-group{margin-bottom:18px;}
+.form-group label{display:block;font-size:10.5px;font-weight:600;color:var(--burgundy2);margin-bottom:8px;letter-spacing:2px;text-transform:uppercase;}
+.form-group input,.form-group select,.form-group textarea{width:100%;padding:13px 16px;border:1.5px solid var(--border);border-radius:var(--radius);font-family:'Poppins',sans-serif;font-size:15px;color:var(--espresso);background:var(--cream);transition:border-color .2s,background .2s;outline:none;}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--burgundy2);background:#fff;box-shadow:0 0 0 3px rgba(122,31,61,0.08);}
+.form-group textarea{resize:vertical;min-height:110px;}
+.form-submit{width:100%;padding:16px;background:linear-gradient(135deg,var(--burgundy),var(--burgundy2));color:#fff;font-size:16px;font-weight:600;border:none;border-radius:30px;cursor:pointer;transition:transform .2s,box-shadow .2s;font-family:'Poppins',sans-serif;box-shadow:0 4px 20px rgba(122,31,61,0.32);}
+.form-submit:hover{transform:translateY(-2px);box-shadow:0 8px 32px rgba(122,31,61,0.50);}
+.success-msg{display:none;background:var(--ivory);color:var(--burgundy2);border-radius:var(--radius);padding:14px 18px;font-weight:600;margin-top:14px;text-align:center;font-size:14px;border:1px solid var(--burgundy3);}
+.contact-details{display:flex;flex-direction:column;gap:0;}
+.contact-details-header{margin-bottom:36px;}
+.contact-details-header h3{font-family:'Playfair Display',serif;color:var(--espresso);font-size:2rem;font-weight:600;font-style:italic;margin-bottom:10px;}
+.contact-details-header p{color:var(--muted);font-size:14px;line-height:1.80;font-weight:400;}
+.detail-item{padding:22px 0;border-bottom:1px solid var(--border);display:flex;gap:18px;align-items:flex-start;}
+.detail-icon{width:42px;height:42px;border-radius:10px;background:var(--white);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.detail-item h4{font-size:10px;color:var(--muted);font-weight:600;letter-spacing:2px;text-transform:uppercase;margin-bottom:5px;}
+.detail-item a,.detail-item span{font-size:15px;font-weight:500;color:var(--espresso);}
+.detail-item a:hover{color:var(--burgundy2);}
+.map-embed{border-radius:var(--radius2);overflow:hidden;margin-top:28px;border:1px solid var(--border);}
+.map-embed iframe{width:100%;display:block;}
+.gmaps-btn{display:flex;align-items:center;justify-content:center;gap:10px;background:var(--navy);color:#fff;padding:14px 24px;border-radius:var(--radius2);font-weight:500;font-size:14px;margin-top:16px;transition:background .2s;width:100%;}
+.gmaps-btn:hover{background:var(--burgundy2);}
+.cta-strip{background:linear-gradient(135deg,var(--navy),var(--navy2));padding:80px 24px;text-align:center;position:relative;overflow:hidden;}
+.cta-strip::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 50% 100%,rgba(201,162,39,0.16) 0%,transparent 60%);}
+.cta-strip *{position:relative;}
+.cta-strip h2{font-family:'Playfair Display',serif;color:#fff;font-size:clamp(2rem,4vw,3.4rem);font-weight:700;margin-bottom:14px;line-height:1.14;}
+.cta-strip h2 em{font-style:italic;color:var(--gold2);}
+.cta-strip p{color:rgba(255,255,255,0.82);font-size:16px;max-width:540px;margin:0 auto 40px;line-height:1.80;font-weight:400;}
+.cta-btns{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;}
+.btn-white{background:#fff;color:var(--navy);font-size:15px;font-weight:700;padding:15px 38px;border-radius:30px;border:none;cursor:pointer;transition:transform .2s,box-shadow .2s;display:inline-block;box-shadow:0 4px 24px rgba(0,0,0,0.12);}
+.btn-white:hover{transform:translateY(-2px);}
+.btn-outline-white{background:transparent;color:#fff;font-size:15px;font-weight:500;padding:14px 32px;border-radius:30px;border:2px solid rgba(255,255,255,.50);cursor:pointer;transition:background .2s;display:inline-block;}
+.btn-outline-white:hover{background:rgba(255,255,255,0.15);}
+.float-cta{position:fixed;bottom:28px;right:28px;z-index:999;}
+.float-btn{background:linear-gradient(135deg,var(--gold),var(--gold2));color:var(--espresso);border-radius:50px;padding:13px 22px;display:flex;align-items:center;gap:9px;box-shadow:0 4px 28px rgba(201,162,39,0.55);font-weight:700;font-size:14px;white-space:nowrap;transition:transform .2s;animation:gpulse 3s infinite;}
+.float-btn:hover{transform:scale(1.04);}
+@keyframes gpulse{0%,100%{box-shadow:0 4px 28px rgba(201,162,39,0.55);}50%{box-shadow:0 4px 48px rgba(122,31,61,0.65);}}
+footer{background:var(--navy);color:#b7c0d4;padding:72px 24px 32px;border-top:1px solid var(--border);}
+.footer-grid{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:2.5fr 1fr 1fr 1.5fr;gap:52px;}
+.footer-brand img{height:46px;margin-bottom:18px;}
+.footer-brand h4{font-family:'Playfair Display',serif;color:#fff;font-size:20px;font-weight:700;margin-bottom:12px;}
+.footer-brand p{font-size:13.5px;line-height:1.78;max-width:280px;color:#9aa5bd;font-weight:400;}
+.footer-col h5{color:#fff;font-size:10px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;margin-bottom:18px;}
+.footer-col ul{list-style:none;}
+.footer-col ul li{margin-bottom:10px;}
+.footer-col ul li a{font-size:13.5px;color:#9aa5bd;font-weight:400;transition:color .2s;}
+.footer-col ul li a:hover{color:var(--gold2);}
+.footer-col p{font-size:13.5px;color:#9aa5bd;line-height:1.80;font-weight:400;}
+.footer-col a{color:#9aa5bd;transition:color .2s;}
+.footer-col a:hover{color:var(--gold2);}
+.footer-divider{border:none;border-top:1px solid #2e3f5e;margin:52px auto 24px;max-width:1240px;}
+.footer-bottom{display:flex;justify-content:space-between;align-items:center;max-width:1240px;margin:0 auto;font-size:12.5px;color:#7c88a4;flex-wrap:wrap;gap:12px;}
+@media(max-width:1024px){.svc-grid{grid-template-columns:repeat(2,1fr);}.footer-grid{grid-template-columns:1fr 1fr;}.why-grid{grid-template-columns:repeat(2,1fr);}}
+@media(max-width:900px){.hero{grid-template-columns:1fr;min-height:auto;}.hero-right{height:400px;}.hero-left{padding:80px 28px 60px;}.about-editorial{grid-template-columns:1fr;}.about-img-side{height:360px;}.about-text-side{padding:48px 28px;}.features-split{grid-template-columns:1fr;gap:48px;}.contact-grid{grid-template-columns:1fr;}.testi-layout{grid-template-columns:1fr;}.faq-cols{grid-template-columns:1fr;}.form-row{grid-template-columns:1fr;}.footer-grid{grid-template-columns:1fr 1fr;}}
+@media(max-width:700px){nav{display:none;}.hamburger{display:flex;}.btn-book{display:none;}.hero-stats{gap:20px;}.svc-grid{grid-template-columns:1fr;}.why-grid{grid-template-columns:1fr;}.float-btn .call-text{display:none;}.float-btn{padding:14px;border-radius:50%;}.header-inner{padding:0 20px;}.footer-grid{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+
+<div class="ticker">
+  <div class="ticker-inner">
+    <span>Performing Arts Theater</span><span>Concert Venue Rental</span><span>Live Music Venue</span><span>Event Space Rental</span><span>Private Theater Rental</span><span>Event Hall Rental</span><span>Community Events</span><span>Brighton Beach Brooklyn</span><span>Performing Arts Theater</span><span>Concert Venue Rental</span><span>Live Music Venue</span><span>Event Space Rental</span><span>Private Theater Rental</span><span>Event Hall Rental</span><span>Community Events</span><span>Brighton Beach Brooklyn</span>
+  </div>
+</div>
+
+<header>
+  <div class="header-inner">
+    <div class="logo-wrap">
+      <img src="https://oceanatheater.com/wp-content/uploads/2022/03/seating-charts.png" alt="Oceana Theater Logo" onerror="this.style.display='none'"/>
+      <div class="logo-text"><strong>Oceana Theater</strong><small>Brighton Beach Performing Arts</small></div>
+    </div>
+    <nav>
+      <a href="#" class="nav-link active" onclick="showPage('page-home',this);return false;">Home</a>
+      <a href="#" class="nav-link" onclick="showPage('page-about',this);return false;">About</a>
+      <a href="#" class="nav-link" onclick="showPage('page-services',this);return false;">Services</a>
+      <a href="#" class="nav-link" onclick="showPage('page-contact',this);return false;">Contact</a>
+    </nav>
+    <div class="hdr-right">
+      <a href="tel:6462001555" class="hdr-phone">
+        <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 01.01 2.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+        646-200-1555
+      </a>
+      <button class="btn-book" onclick="showPage('page-contact',null)">Reserve The Theater</button>
+    </div>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+  </div>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#" onclick="showPage('page-home',null);toggleMenu();return false;">Home</a>
+    <a href="#" onclick="showPage('page-about',null);toggleMenu();return false;">About</a>
+    <a href="#" onclick="showPage('page-services',null);toggleMenu();return false;">Services</a>
+    <a href="#" onclick="showPage('page-contact',null);toggleMenu();return false;">Contact</a>
+  </div>
+</header>
+
+<!-- HOME -->
+<div id="page-home" class="page active">
+  <section class="hero" style="padding:0;">
+    <div class="hero-left">
+      <div class="hero-label"><div class="hero-label-line"></div><div class="hero-label-text">Brighton Beach · Brooklyn NY 11235</div></div>
+      <h1>An <em>Elegant</em> Stage<br/><strong>For Every Performance.</strong></h1>
+      <p class="hero-desc">Oceana Theater is Brighton Beach's premier performing arts venue — a beautifully appointed stage and seating hall for concerts, theatrical productions, private events, and community gatherings alike.</p>
+      <div class="hero-actions">
+        <button class="btn-primary" onclick="showPage('page-contact',null)">Reserve The Theater</button>
+        <a href="tel:6462001555" class="btn-ghost">Call 646-200-1555</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hstat"><div class="hstat-num">Grand</div><div class="hstat-lbl">Seating Hall</div></div>
+        <div class="hstat"><div class="hstat-num">Full</div><div class="hstat-lbl">Stage & Sound</div></div>
+        <div class="hstat"><div class="hstat-num">5★</div><div class="hstat-lbl">Google Rated</div></div>
+      </div>
+    </div>
+    <div class="hero-right">
+      <img class="hero-img" src="https://images.unsplash.com/photo-1503095396549-807759245b35?w=900&q=85" alt="Oceana Theater Performing Arts Venue Brooklyn" onerror="this.style.background='linear-gradient(135deg,#1a2744,#7a1f3d)';this.removeAttribute('src');"/>
+      <div class="hero-badge-float"><strong>Brighton Beach</strong><span>Brooklyn, NY</span></div>
+    </div>
+  </section>
+
+  <div class="service-marquee">
+    <div class="marquee-inner">
+      <span class="marquee-item">Performing Arts Theater</span><span class="marquee-item">Concert Venue Rental</span><span class="marquee-item">Live Music Venue</span><span class="marquee-item">Event Space Rental</span><span class="marquee-item">Private Theater Rental</span><span class="marquee-item">Event Hall Rental</span><span class="marquee-item">Community Events</span><span class="marquee-item">Corporate Presentations</span><span class="marquee-item">Performing Arts Theater</span><span class="marquee-item">Concert Venue Rental</span><span class="marquee-item">Live Music Venue</span><span class="marquee-item">Event Space Rental</span><span class="marquee-item">Private Theater Rental</span><span class="marquee-item">Event Hall Rental</span><span class="marquee-item">Community Events</span><span class="marquee-item">Corporate Presentations</span>
+    </div>
+  </div>
+
+  <section class="bg-ivory">
+    <div class="container">
+      <div class="features-split">
+        <div class="features-img-col">
+          <div class="feat-accent"></div>
+          <img src="https://images.unsplash.com/photo-1580809361436-42a7ec204889?w=700&q=85" alt="Oceana Theater Stage Curtain Brooklyn" loading="lazy" onerror="this.style.background='linear-gradient(135deg,#1a2744,#7a1f3d)';this.style.minHeight='520px';this.style.borderRadius='12px';this.removeAttribute('src');"/>
+          <div class="feat-badge"><strong>Est.</strong><small>Brighton Beach</small></div>
+        </div>
+        <div>
+          <div class="sec-eyebrow"><div class="eyebrow-line"></div><div class="eyebrow-text">Why Oceana</div></div>
+          <h2 class="sec-title">A Theater Built<br/><em>For the Occasion</em></h2>
+          <p class="sec-sub" style="margin-bottom:12px;">Oceana Theater gives Brighton Beach performers, organizers, and companies a refined venue with the seating, sound, and stage presence a real performance deserves — without the price tag of a Manhattan theater house.</p>
+          <div class="features-list">
+            <div class="feat-item">
+              <div class="feat-icon"><svg width="20" height="20" fill="none" stroke="#fff" stroke-width="2.5" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></div>
+              <div class="feat-body"><h4>Full Stage & Sound System</h4><p>A dedicated stage with professional sound and lighting equipment, ready for concerts, plays, and presentations without extra rentals.</p></div>
+            </div>
+            <div class="feat-item">
+              <div class="feat-icon"><svg width="20" height="20" fill="none" stroke="#fff" stroke-width="2.5" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 000-7.78z"/></svg></div>
+              <div class="feat-body"><h4>Configurable Seating Charts</h4><p>From theater-style rows to open floor layouts, our seating configuration adapts to your production and audience size.</p></div>
+            </div>
+            <div class="feat-item">
+              <div class="feat-icon"><svg width="20" height="20" fill="none" stroke="#fff" stroke-width="2.5" viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg></div>
+              <div class="feat-body"><h4>Honest, All-In Pricing</h4><p>A clear rental quote that covers the theater, seating, and support staff — no surprise production charges added later.</p></div>
+            </div>
+          </div>
+          <button class="btn-primary" onclick="showPage('page-contact',null)">Reserve The Theater</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-ivory">
+    <div class="container">
+      <div class="testi-layout">
+        <div class="testi-left">
+          <div class="big-quote">"</div>
+          <div class="sec-eyebrow"><div class="eyebrow-line"></div><div class="eyebrow-text">From The Audience</div></div>
+          <h2 class="sec-title" style="margin-bottom:16px;">What Brooklyn<br/><em>Performers Say</em></h2>
+          <p style="color:var(--muted);font-size:15px;line-height:1.80;font-weight:400;margin-bottom:28px;">Real feedback from directors, performers, and organizers who booked Oceana Theater.</p>
+          <a href="https://www.google.com/maps?cid=2251486623248392015" target="_blank" class="btn-primary" style="font-size:14px;padding:12px 28px;">Read All Reviews</a>
+        </div>
+        <div class="testi-right">
+          <div class="testi-card"><div class="testi-tag">Theater Production</div><div class="stars">★★★★★</div><p>Our community theater group staged a full production here and the seating configuration made every sightline work perfectly. The team helped us set the stage exactly how we needed it. A genuinely beautiful room to perform in.</p><div class="testi-author"><div class="testi-avatar">S</div><div><div class="testi-name">Svetlana P.</div><div class="testi-loc">Brighton Beach, Brooklyn</div></div></div></div>
+          <div class="testi-card"><div class="testi-tag">Concert Rental</div><div class="stars">★★★★★</div><p>Booked Oceana for a chamber music concert and the acoustics in the hall were far better than I expected. Staff was attentive during setup and the whole evening ran without a single hiccup. Highly recommend for live performances.</p><div class="testi-author"><div class="testi-avatar">I</div><div><div class="testi-name">Igor V.</div><div class="testi-loc">Sheepshead Bay, Brooklyn</div></div></div></div>
+          <div class="testi-card"><div class="testi-tag">Community Event</div><div class="stars">★★★★★</div><p>We hosted our neighborhood association's annual gathering at Oceana Theater and everyone was impressed by how elegant the space felt. Pricing was reasonable for a hall of this quality. We'll be back next year without question.</p><div class="testi-author"><div class="testi-avatar">L</div><div><div class="testi-name">Larisa N.</div><div class="testi-loc">Coney Island, Brooklyn</div></div></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-cream">
+    <div class="container">
+      <div class="centered" style="margin-bottom:52px;">
+        <div class="sec-eyebrow" style="justify-content:center;"><div class="eyebrow-line"></div><div class="eyebrow-text">The Oceana Difference</div></div>
+        <h2 class="sec-title">Why Brooklyn Chooses<br/><em>Oceana Theater</em></h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-card"><div class="why-icon">🎭</div><h3>True Theater Setting</h3><p>A dedicated stage and seating hall — not a repurposed banquet room — designed for real performances, from theater to chamber concerts.</p></div>
+        <div class="why-card"><div class="why-icon">🎶</div><h3>Concert-Ready Acoustics</h3><p>Sound and lighting built into the room deliver a clean, professional mix for live music, spoken word, and staged productions alike.</p></div>
+        <div class="why-card"><div class="why-icon">🪑</div><h3>Flexible Seating Charts</h3><p>Configure the hall for theater-style rows, banquet seating, or open floor standing room depending on your event's format.</p></div>
+        <div class="why-card"><div class="why-icon">📍</div><h3>Brighton Beach Location</h3><p>Close to the boardwalk and easy transit access, making Oceana Theater simple to reach for performers and guests across Brooklyn.</p></div>
+        <div class="why-card"><div class="why-icon">💰</div><h3>Fair, Transparent Pricing</h3><p>A single clear rental rate covers the theater and its equipment — no last-minute production fees added to your final bill.</p></div>
+        <div class="why-card"><div class="why-icon">👥</div><h3>Community Events Welcome</h3><p>Neighborhood associations, fundraisers, and local gatherings are priced to make Oceana Theater genuinely accessible to Brighton Beach.</p></div>
+        <div class="why-card"><div class="why-icon">💳</div><h3>Easy Payment</h3><p>Credit card and cash accepted, keeping every booking and settlement straightforward for performers and event organizers alike.</p></div>
+        <div class="why-card"><div class="why-icon">🎬</div><h3>Corporate Presentations</h3><p>The theater's stage and seating format also suit conferences, corporate presentations, and film screenings needing a formal setting.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="cta-strip">
+    <h2>Your Performance<br/><em>Deserves This Stage.</em></h2>
+    <p>Brighton Beach, Brooklyn NY 11235 · Cash & Credit Card Accepted</p>
+    <div class="cta-btns">
+      <button class="btn-white" onclick="showPage('page-contact',null)">Reserve The Theater</button>
+      <a href="tel:6462001555" class="btn-outline-white">Call 646-200-1555</a>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<div id="page-about" class="page">
+  <section style="padding:80px 24px 60px;background:var(--ivory);">
+    <div class="container">
+      <div class="sec-eyebrow"><div class="eyebrow-line"></div><div class="eyebrow-text">About Us</div></div>
+      <h1 style="font-family:'Playfair Display',serif;color:var(--espresso);font-size:clamp(2.4rem,5vw,4.2rem);font-weight:700;line-height:1.10;max-width:720px;margin-bottom:20px;">Brighton Beach's <em style="font-style:italic;color:var(--burgundy2);">Performing Arts</em><br/>Theater</h1>
+      <p style="color:var(--muted);font-size:17px;max-width:640px;line-height:1.86;font-weight:400;">Oceana Theater brings a genuine theater setting to Brighton Beach — a proper stage, configurable seating, and the acoustics a real performance deserves.</p>
+    </div>
+  </section>
+  <div class="about-editorial">
+    <div class="about-img-side"><img src="https://images.unsplash.com/photo-1571266028243-d220c9c3b31e?w=700&q=85" alt="Oceana Theater Interior Brooklyn" loading="lazy" onerror="this.style.background='linear-gradient(135deg,#1a2744,#7a1f3d)';"/></div>
+    <div class="about-text-side">
+      <div class="sec-eyebrow"><div class="eyebrow-line"></div><div class="eyebrow-text">Our Story</div></div>
+      <h2 class="sec-title">A Stage Rooted<br/><em>In the Neighborhood</em></h2>
+      <p>Oceana Theater opened on Brighton Beach Ave to give the neighborhood something it had been missing — a proper performing arts venue with a real stage, real seating, and real acoustics, priced within reach of local performers and organizers alike.</p>
+      <p>From community theater productions to chamber concerts, corporate presentations, and neighborhood gatherings, Oceana Theater has hosted it all. Our configurable seating charts and in-house sound and lighting mean every event steps onto a stage that's already ready for them.</p>
+      <ul class="about-checks">
+        <li><div class="check-dot"></div>Performing arts theater & concert venue</li>
+        <li><div class="check-dot"></div>Private theater & event hall rental</li>
+        <li><div class="check-dot"></div>Configurable seating & staging</li>
+        <li><div class="check-dot"></div>Full sound & lighting included</li>
+        <li><div class="check-dot"></div>Cash and credit card accepted</li>
+        <li><div class="check-dot"></div>Located on Brighton Beach Ave, Brooklyn</li>
+      </ul>
+      <button class="btn-primary" onclick="showPage('page-contact',null)">Reserve The Theater</button>
+    </div>
+  </div>
+  <section class="bg-linen">
+    <div class="container">
+      <div class="faq-cols">
+        <div class="faq-sidebar">
+          <div class="big-text">Your<br/>Questions.</div>
+          <p>Common questions from performers and organizers about booking Oceana Theater.</p>
+          <a href="tel:6462001555" class="btn-primary" style="font-size:14px;padding:12px 26px;">Call 646-200-1555</a>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">How do I reserve the theater for a performance?<svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></div><div class="faq-a">Call 646-200-1555 or submit a request through our contact form with your preferred date, event type, and expected audience size. We'll confirm availability and walk you through pricing before you commit.</div></div>
+          <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">What seating configurations are available?<svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></div><div class="faq-a">Oceana Theater offers configurable seating charts — theater-style rows, banquet-style tables, or open floor standing room — depending on your event format. We'll review the options with you during your booking call.</div></div>
+          <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">Is sound equipment included with the theater rental?<svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></div><div class="faq-a">Yes. Every rental includes access to the theater's in-house sound system and stage lighting. Productions with specialized equipment needs can coordinate additional gear with our team ahead of the event.</div></div>
+          <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">Can community groups book the theater affordably?<svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></div><div class="faq-a">Yes, Oceana Theater welcomes community theater groups, fundraisers, and neighborhood associations, with rates that make the venue genuinely accessible for local organizations in Brighton Beach.</div></div>
+          <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">Do you host corporate presentations or film screenings?<svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></div><div class="faq-a">Absolutely. The theater's stage, screen capability, and seating layout suit corporate presentations, conferences, and film screenings that need a formal, well-equipped setting.</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="cta-strip"><h2>Brighton Beach<br/><em>Performances Belong Here.</em></h2><p>1029 Brighton Beach Ave, Brooklyn NY 11235 · Cash & Credit Card</p><div class="cta-btns"><button class="btn-white" onclick="showPage('page-contact',null)">Reserve The Theater</button><a href="tel:6462001555" class="btn-outline-white">Call 646-200-1555</a></div></div>
+</div>
+
+<!-- SERVICES -->
+<div id="page-services" class="page">
+  <section style="padding:80px 24px 60px;background:var(--ivory);">
+    <div class="container">
+      <div class="sec-eyebrow"><div class="eyebrow-line"></div><div class="eyebrow-text">All Services</div></div>
+      <h1 style="font-family:'Playfair Display',serif;color:var(--espresso);font-size:clamp(2.4rem,5vw,4rem);font-weight:700;line-height:1.10;max-width:700px;margin-bottom:20px;">Every Performance<br/><em style="color:var(--burgundy2);">We Stage</em></h1>
+      <p style="color:var(--muted);font-size:16px;max-width:560px;line-height:1.86;font-weight:400;">Full performing arts venue rental in Brighton Beach, Brooklyn. Call 646-200-1555.</p>
+    </div>
+  </section>
+  <section style="padding:96px 0;">
+    <div class="svc-grid">
+      <div class="svc-tile"><img class="svc-tile-img" src="https://images.unsplash.com/photo-1503095396549-807759245b35?w=500&q=80" alt="Performing Arts Theater Rental Brooklyn" loading="lazy" onerror="this.style.background='#1a2744';this.style.height='180px';this.style.display='block';this.removeAttribute('src');"/><div class="svc-tile-body"><div class="svc-num">01</div><h3>Performing Arts Theater</h3><p>A dedicated stage and seating hall for plays, dance recitals, and performing arts showcases of any scale, staffed and ready to go.</p><div class="svc-link" onclick="showPage('page-contact',null)">Reserve The Theater</div></div></div>
+      <div class="svc-tile"><img class="svc-tile-img" src="https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?w=500&q=80" alt="Concert Venue Rental Brooklyn Theater" loading="lazy" onerror="this.style.background='#7a1f3d';this.style.height='180px';this.style.display='block';this.removeAttribute('src');"/><div class="svc-tile-body"><div class="svc-num">02</div><h3>Concert Venue Rental</h3><p>Live concert rental with theater-quality acoustics, in-house sound, and stage lighting ready for solo acts through full ensembles.</p><div class="svc-link" onclick="showPage('page-contact',null)">Reserve The Theater</div></div></div>
+      <div class="svc-tile"><img class="svc-tile-img" src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500&q=80" alt="Live Music Venue Brooklyn Theater" loading="lazy" onerror="this.style.background='#1a2744';this.style.height='180px';this.style.display='block';this.removeAttribute('src');"/><div class="svc-tile-body"><div class="svc-num">03</div><h3>Live Music Venue Space</h3><p>A seated venue space for chamber ensembles, singer-songwriters, and live bands seeking real theater acoustics for their performance.</p><div class="svc-link" onclick="showPage('page-contact',null)">Reserve The Theater</div></div></div>
+      <div class="svc-tile"><img class="svc-tile-img" src="https://images.unsplash.com/photo-1580655653885-65763b2597d0?w=500&q=80" alt="Event Space Venue Rental Brooklyn" loading="lazy" onerror="this.style.background='#7a1f3d';this.style.height='180px';this.style.display='block';this.removeAttribute('src');"/><div class="svc-tile-body"><div class="svc-num">04</div><h3>Event Space Rental</h3><p>Flexible event space for galas, receptions, and formal gatherings with the seating and stage presence a memorable evening needs.</p><div class="svc-link" onclick="showPage('page-contact',null)">Reserve The Theater</div></div></div>
+      <div class="svc-tile"><img class="svc-tile-img" src="https://images.unsplash.com/photo-1478147427282-58a87a120781?w=500&q=80" alt="Private Theater Rental Brooklyn" loading="lazy" onerror="this.style.background='#1a2744';this.style.height='180px';this.style.display='block';this.removeAttribute('src');"/><div class="svc-tile-body"><div class="svc-num">05</div><h3>Private Theater Rental</h3><p>Rent the theater privately for rehearsals, table reads, or exclusive productions with complete control over your schedule.</p><div class="svc-link" onclick="showPage('page-contact',null)">Reserve The Theater</div></div></div>
+      <div class="svc-tile"><img class="svc-tile-img" src="https://images.unsplash.com/photo-1580809361436-42a7ec204889?w=500&q=80" alt="Event Hall Rental Brooklyn Theater" loading="lazy" onerror="this.style.background='#7a1f3d';this.style.height='180px';this.style.display='block';this.removeAttribute('src');"/><div class="svc-tile-body"><div class="svc-num">06</div><h3>Event Hall Rental</h3><p>A spacious, elegant hall for weddings, receptions, and large gatherings — with formal seating options and a genuine stage presence.</p><div class="svc-link" onclick="showPage('page-contact',null)">Reserve The Theater</div></div></div>
+      <div class="svc-tile"><img class="svc-tile-img" src="https://images.unsplash.com/photo-1571266028243-d220c9c3b31e?w=500&q=80" alt="Community Events Brighton Beach" loading="lazy" onerror="this.style.background='#1a2744';this.style.height='180px';this.style.display='block';this.removeAttribute('src');"/><div class="svc-tile-body"><div class="svc-num">07</div><h3>Community Events</h3><p>Affordable booking rates for neighborhood associations, fundraisers, and local gatherings across Brighton Beach and beyond.</p><div class="svc-link" onclick="showPage('page-contact',null)">Reserve The Theater</div></div></div>
+      <div class="svc-tile"><img class="svc-tile-img" src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=500&q=80" alt="Corporate Presentations Theater Brooklyn" loading="lazy" onerror="this.style.background='#7a1f3d';this.style.height='180px';this.style.display='block';this.removeAttribute('src');"/><div class="svc-tile-body"><div class="svc-num">08</div><h3>Corporate Presentations</h3><p>A polished theater setting for conferences, product launches, and corporate presentations that call for a formal stage.</p><div class="svc-link" onclick="showPage('page-contact',null)">Reserve The Theater</div></div></div>
+      <div class="svc-tile"><img class="svc-tile-img" src="https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?w=500&q=80" alt="Film Screenings Oceana Theater" loading="lazy" onerror="this.style.background='#1a2744';this.style.height='180px';this.style.display='block';this.removeAttribute('src');"/><div class="svc-tile-body"><div class="svc-num">09</div><h3>Film Screenings</h3><p>Screen your feature or short film in a proper theater environment with quality projection, sound, and seated audience comfort.</p><div class="svc-link" onclick="showPage('page-contact',null)">Reserve The Theater</div></div></div>
+    </div>
+  </section>
+  <div class="cta-strip"><h2>Every Performance<br/><em>Deserves This Stage.</em></h2><p>Brighton Beach, Brooklyn · All Event Types Welcome</p><div class="cta-btns"><button class="btn-white" onclick="showPage('page-contact',null)">Reserve The Theater</button><a href="tel:6462001555" class="btn-outline-white">Call 646-200-1555</a></div></div>
+</div>
+
+<!-- CONTACT -->
+<div id="page-contact" class="page">
+  <section style="padding:80px 24px 60px;background:var(--ivory);">
+    <div class="container">
+      <div class="sec-eyebrow"><div class="eyebrow-line"></div><div class="eyebrow-text">Reserve The Theater</div></div>
+      <h1 style="font-family:'Playfair Display',serif;color:var(--espresso);font-size:clamp(2.4rem,5vw,4rem);font-weight:700;line-height:1.10;max-width:700px;margin-bottom:18px;">Contact<br/><em style="font-style:italic;color:var(--burgundy2);">Oceana Theater</em></h1>
+      <p style="color:var(--muted);font-size:16px;max-width:540px;line-height:1.86;font-weight:400;">Call 646-200-1555 or fill out the form below. Serving Brighton Beach and all of Brooklyn.</p>
+    </div>
+  </section>
+  <section class="contact-section">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-form-wrap">
+          <h3>Reserve The Theater</h3>
+          <p>Tell us about your event and we'll respond promptly. For fastest service call 646-200-1555 directly.</p>
+          <div class="form-row">
+            <div class="form-group"><label>First Name</label><input type="text" id="fname" placeholder="Svetlana"/></div>
+            <div class="form-group"><label>Last Name</label><input type="text" id="lname" placeholder="Petrova"/></div>
+          </div>
+          <div class="form-group"><label>Phone Number</label><input type="tel" id="phone" placeholder="(646) 000-0000"/></div>
+          <div class="form-group"><label>Email Address</label><input type="email" id="email" placeholder="svetlana@email.com"/></div>
+          <div class="form-group"><label>Event Type</label>
+            <select id="svc">
+              <option value="">Select an Event Type</option>
+              <option>Theatrical Production</option>
+              <option>Concert / Live Music</option>
+              <option>Private Theater Rental</option>
+              <option>Event Space Rental</option>
+              <option>Event Hall Rental</option>
+              <option>Community Event</option>
+              <option>Corporate Presentation</option>
+              <option>Film Screening</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group"><label>Describe Your Event</label><textarea id="msg" placeholder="Tell us about your event date, expected audience size, and any staging or seating needs. We'll respond with availability and a clear quote..."></textarea></div>
+          <button class="form-submit" onclick="submitForm()">Reserve The Theater</button>
+          <div class="success-msg" id="successMsg">✓ Request received! We'll contact you promptly with availability. For fastest service, call 646-200-1555.</div>
+        </div>
+        <div class="contact-details">
+          <div class="contact-details-header"><h3>Reach Us<br/>in Brighton Beach</h3><p>Oceana Theater is located on Brighton Beach Ave, Brooklyn. Call 646-200-1555 or fill out the form to reserve your date.</p></div>
+          <div class="detail-item"><div class="detail-icon"><svg width="18" height="18" fill="none" stroke="var(--burgundy2)" stroke-width="2.5" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 01.01 2.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg></div><div><h4>Phone</h4><a href="tel:6462001555">646-200-1555</a></div></div>
+          <div class="detail-item"><div class="detail-icon"><svg width="18" height="18" fill="none" stroke="var(--burgundy2)" stroke-width="2.5" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div><h4>Address</h4><span>1029 Brighton Beach Ave<br/>Brooklyn, NY 11235</span></div></div>
+          <div class="detail-item"><div class="detail-icon"><svg width="18" height="18" fill="none" stroke="var(--burgundy2)" stroke-width="2.5" viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg></div><div><h4>Payment</h4><span>Credit Card · Cash</span></div></div>
+          <div class="detail-item" style="border-bottom:none;"><div class="detail-icon"><svg width="18" height="18" fill="none" stroke="var(--burgundy2)" stroke-width="2.5" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div><div><h4>Website</h4><a href="https://oceanatheater.com" target="_blank">oceanatheater.com</a></div></div>
+          <a href="https://www.google.com/maps?cid=2251486623248392015" target="_blank" class="gmaps-btn">📍 Open in Google Maps</a>
+          <div class="map-embed"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3018.482211568296!2d-73.9582977!3d40.5787048!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c245ffe5d99b29%3A0x1f3ee327ab439f4f!2sOceana%20Theater!5e1!3m2!1sen!2s!4v1784290546984!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <img src="https://oceanatheater.com/wp-content/uploads/2022/03/seating-charts.png" alt="Oceana Theater" onerror="this.style.display='none'"/>
+      <h4>Oceana Theater</h4>
+      <p>Brighton Beach's premier performing arts theater — concerts, private theater rentals, event hall bookings, and community events under one elegant roof.</p>
+    </div>
+    <div class="footer-col"><h5>Navigate</h5><ul><li><a href="#" onclick="showPage('page-home',null);return false;">Home</a></li><li><a href="#" onclick="showPage('page-about',null);return false;">About Us</a></li><li><a href="#" onclick="showPage('page-services',null);return false;">Our Services</a></li><li><a href="#" onclick="showPage('page-contact',null);return false;">Reserve The Theater</a></li><li><a href="https://oceanatheater.com" target="_blank">oceanatheater.com</a></li></ul></div>
+    <div class="footer-col"><h5>Services</h5><ul><li><a href="#" onclick="showPage('page-services',null);return false;">Performing Arts Theater</a></li><li><a href="#" onclick="showPage('page-services',null);return false;">Concert Venue Rental</a></li><li><a href="#" onclick="showPage('page-services',null);return false;">Private Theater Rental</a></li><li><a href="#" onclick="showPage('page-services',null);return false;">Event Hall Rental</a></li><li><a href="#" onclick="showPage('page-services',null);return false;">Community Events</a></li><li><a href="#" onclick="showPage('page-services',null);return false;">Corporate Presentations</a></li></ul></div>
+    <div class="footer-col"><h5>Contact</h5><p>📍 1029 Brighton Beach Ave<br/>Brooklyn, NY 11235</p><br/><p>📞 <a href="tel:6462001555">646-200-1555</a></p><br/><p>💳 Credit Card · Cash</p></div>
+  </div>
+  <hr class="footer-divider"/>
+  <div class="footer-bottom"><span>© 2026 Oceana Theater. All rights reserved.</span><span>Oceana Theater Brooklyn · Performing Arts Theater Brighton Beach · Concert Venue Brooklyn</span></div>
+</footer>
+
+<a href="tel:6462001555" class="float-cta"><div class="float-btn"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 01.01 2.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg><span class="call-text">646-200-1555</span></div></a>
+
+<script>
+function showPage(id,el){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));document.getElementById(id).classList.add('active');document.querySelectorAll('.nav-link').forEach(a=>a.classList.remove('active'));if(el&&el.classList){el.classList.add('active');}else{document.querySelectorAll('.nav-link').forEach(a=>{if(a.getAttribute('onclick')&&a.getAttribute('onclick').includes("'"+id+"'"))a.classList.add('active');});}window.scrollTo({top:0,behavior:'smooth'});}
+function toggleMenu(){document.getElementById('hamburger').classList.toggle('open');document.getElementById('mobileNav').classList.toggle('open');}
+function toggleFaq(el){var ans=el.nextElementSibling;var isOpen=el.classList.contains('open');document.querySelectorAll('.faq-q').forEach(q=>{q.classList.remove('open');q.nextElementSibling.classList.remove('open');});if(!isOpen){el.classList.add('open');ans.classList.add('open');}}
+function submitForm(){var f=document.getElementById('fname').value.trim(),l=document.getElementById('lname').value.trim(),e=document.getElementById('email').value.trim(),p=document.getElementById('phone').value.trim();if(!f||!l||!e||!p){alert('Please fill in all required fields.');return;}document.getElementById('successMsg').style.display='block';['fname','lname','email','phone','msg'].forEach(function(id){var el=document.getElementById(id);if(el)el.value='';});var st=document.getElementById('svc');if(st)st.selectedIndex=0;}
+</script>
+</body>
+</html>
